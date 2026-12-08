@@ -4,17 +4,31 @@
 <head>
     <meta charset="UTF-8" />
     <title>Psiquico</title>
-    <link rel="stylesheet" href="psiquico.css" />
+    <link rel="stylesheet" href="../css/psiquico.css" />
     <script src="api.js" defer></script>
 </head>
 
 <body>
     <header>
-
+        <section id="header">
+            <section>
+                <h1>Pokédex</h1>
+            </section>
+            <section id="menu-header">
+                <b><a class="botao-header" href="#">Início</a></b>
+                <b><a class="botao-header" href="pages/equipe.html">Equipe</a></b>
+            </section>
+        </section>
     </header>
 
     <main>
+        <form id="idContainer">
+            <label for="tipo">Tipo:</label>
+            <input id="tipo" name="tipo" type="text" />
 
+
+            <button type="submit">Buscar</button>
+        </form>
     </main>
 
     <footer>
