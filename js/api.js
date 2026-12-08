@@ -31,3 +31,4 @@ async function carregarCardsPorTipo(tipo, idContainer) {
         container.innerHTML = '<div class="erro">Falha ao conectar com os servidores da PokéAPI.</div>';
     }
 }
+

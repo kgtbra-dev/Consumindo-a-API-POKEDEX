@@ -1,0 +1,46 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#header {
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 16px;
+    background-color: rgb(59, 217, 253);
+    padding: 15px 20px;
+}
+
+h1 {
+    margin-left: 20px;
+    color: black;   
+}
+
+.botao-header {
+    text-decoration: none;
+    color: black;
+    background-color: greenyellow;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+}
+
+.botao-header:hover {
+    background-color: rgb(59, 215, 32);
+}
+
+#menu-header {
+    display: flex;
+    gap: 15px;
+    margin-right: 20px;
+}
+
+form {
+    background-color: aqua;
+}
