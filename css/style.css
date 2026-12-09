@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: antiquewhite;
+    background-color: white;
 }
 
 header {
@@ -138,7 +138,7 @@ span {
 .elemento {
     border-top: 5px solid rgb(255, 144, 54);
     width: 80vh;
-    background-color: white;
+    background-color: antiquewhite;
     border-radius: 10px;
     padding: 20px;
     transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
