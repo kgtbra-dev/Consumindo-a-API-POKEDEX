@@ -136,6 +136,7 @@ span {
 }
 
 .elemento {
+    border-top: 5px solid rgb(255, 144, 54);
     width: 80vh;
     background-color: white;
     border-radius: 10px;
@@ -146,6 +147,7 @@ span {
 .elemento:hover {
     transform: translateY(-8px);
     box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid rgb(207, 85, 14);
 }
 
 .elemento img {
@@ -165,7 +167,7 @@ span {
 }
 
 .elemento a {
-    background-color: rgb(255, 121, 44);
+    background-color: rgb(255, 144, 54);
     text-decoration: none;
     color: white;
     padding: 8px 20px;
@@ -174,5 +176,5 @@ span {
 }
 
 .elemento a:hover {
-    background-color: rgb(207, 85, 14)
+    background-color: rgb(207, 85, 14);
 }
