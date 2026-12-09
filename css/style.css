@@ -6,12 +6,15 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
+    background-color: antiquewhite;
 }
 
 header {
     padding: 15px 20px;
-    background-color: rgb(255, 12, 12);
+    background-color: rgb(255, 51, 51);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    position: fixed;
+    width: 100%;
 }
 
 header section {
@@ -55,9 +58,9 @@ h1 {
     background-color: rgba(255, 255, 255, 0.945);
     color: red;
     border-radius: 30px;
-    padding: 5px 10px;
+    padding: 2px 4px;
     margin-bottom: 10px;
-    border: 2px solid rgb(255, 0, 0);
+    border: 1.5px solid rgb(255, 0, 0);
 }
 
 #introducao {
@@ -72,7 +75,7 @@ h1 {
 }
 
 #introducao h2 {
-    font-size: 90px;
+    font-size: 70px;
 }
 
 #introducao p {
@@ -122,4 +125,56 @@ span {
 
 #pre-cards p {
     width: 35%;
+}
+
+#elementos {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5vh;
+    margin: 60px 20px;
+}
+
+.elemento {
+    border-top: 5px solid rgb(255, 144, 54);
+    width: 80vh;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
+}
+
+.elemento:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid rgb(207, 85, 14);
+}
+
+.elemento img {
+    background-color: rgb(255, 211, 169);
+    width: 12vh;
+    height: 12vh;
+    border-radius: 20px;
+}
+
+.texto {
+    margin-top: 10px;
+}
+
+.texto p {
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
+
+.elemento a {
+    background-color: rgb(255, 144, 54);
+    text-decoration: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+.elemento a:hover {
+    background-color: rgb(207, 85, 14);
 }
