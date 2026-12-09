@@ -11,6 +11,7 @@ body {
 header {
     padding: 20px 30px;
     background-color: rgb(255, 12, 12);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 header section {
@@ -37,14 +38,88 @@ h1 {
     background-color: rgb(255, 255, 255);
     padding: 10px 12px;
     border-radius: 5px;
-    transition: all 0.5s ease-in-out;
+    transition: all 0.4s ease-in-out;
 }
 
 .botao-menu:hover {
+    color: white;
     background-color: rgb(160, 11, 11);
 }
 
 #menu-header {
     display: flex;
     gap: 20px;
+}
+
+#balao {
+    background-color: rgba(255, 255, 255, 0.945);
+    color: red;
+    border-radius: 30px;
+    padding: 5px 10px;
+    margin-bottom: 10px;
+    border: 2px solid rgb(255, 0, 0);
+}
+
+#introducao {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+    color: white;
+    background-color: rgb(12, 21, 46);
+    text-align: center;
+}
+
+#introducao h2 {
+    font-size: 90px;
+}
+
+#introducao p {
+    margin-top: 10px;
+    font-size: 25px;
+    max-width: 1200px;
+}
+
+span {
+    color: red;
+}
+
+#titulo-intro article {
+   width: 100%;
+   display: flex;
+   justify-content: center;
+}
+
+#botaos-intro {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+    gap: 5vh;
+}
+
+.botao-intro {
+    text-decoration: none;
+    color: white;
+    background-color: red;
+    padding: 10px 12px;
+    border-radius: 5px;
+    transition: all 0.4s ease-in-out;
+}
+
+.botao-intro:hover {
+    background-color: rgb(160, 11, 11);
+}
+
+#pre-cards {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 100px;
+    text-align: center;
+    line-height: 30px;
+}
+
+#pre-cards p {
+    width: 35%;
 }
