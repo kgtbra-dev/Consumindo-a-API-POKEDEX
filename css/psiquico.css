@@ -6,7 +6,7 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: rgb(133, 57, 133);
+    background-color: #957DAB;
 }
 
 #header-inicio {
@@ -89,11 +89,20 @@ label {
 }
 
 #intro {
-    padding: 15px 20px;
-    background-color: blue;
-    font-size: xx-large;
+    padding: 100px 20px;
+    background-color: rgb(245, 229, 255);
+    text-align: center;
+
+}
+
+#intro h2 {
+    font-size: 50px;
+}
+
+#intro p {
+    font-size: x-large;
 }
 
 span {
-    color: blueviolet;
+    color: #957DAB;
 }
