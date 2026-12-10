@@ -1,10 +1,41 @@
-<!--Cada página é dedicada a
-uma categoria elemental e renderiza, no mínimo, 6 cards de Pokémon daquele tipo obtidos dinamicamente da API.-->
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-<!--O layout dos cards não deve se limitar a um quadro simples de dados; ele deve simular as cartas colecionáveis de livraria:
-• Moldura Temática & Cabeçalho: Borda com cantos arredondados destacada na cor do elemento, exibindo nome em maiúsculo e
-número (#ID).
-• Ilustração Oficial em Destaque: Imagem de alta fidelidade obtida da chave sprites.other['official-artwork'].front_default.
-• Faixa de Tipos & Medidas Convertidas: Badges estilizadas com os tipos e indicação de altura (m) e peso (kg) convertidos.
-• Barra de Status / Atributos: Exibição visual de pontos de vida (HP) ou atributos principais para reforçar a estética de jogo de cartas.-->
+<head>
+    <meta charset="UTF-8" />
+    <title>Sombrio</title>
+    <link rel="stylesheet" href="../css/sombrio.css" />
+    <script src="../js/api.js" defer></script>
+</head>
 
+<body>
+    <header>
+        <section id="header">
+            <section>
+                <h1>Pokédex</h1>
+            </section>
+            <section id="menu-header">
+                <b><a class="botao-header" href="#">Início</a></b>
+                <b><a class="botao-header" href="pages/equipe.html">Equipe</a></b>
+            </section>
+        </section>
+    </header>
+
+    <main>
+        <section id="idContainer">
+
+        </section>
+    </main>
+
+    <footer>
+
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            carregarCardsPorTipo('sombrio', 'idContainer')
+        })
+
+    </script>
+</body>
+
+</html>
