@@ -1,0 +1,137 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #DCEFF7;
+}
+
+#header-inicio {
+    padding: 15px;
+    background-color: #075985;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+#header-inicio section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#section-img {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+#logo {
+    width: 50px;
+    height: 50px;
+}
+
+h1 {
+    font-size: 35px;
+    color: white;
+}
+
+.botao-menu {
+    text-decoration: none;
+    color: #075985;
+    font-size: 18px;
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+.botao-menu:hover {
+    color: white;
+    background-color: #0EA5E9;
+}
+
+#menu-header {
+    display: flex;
+    gap: 20px;
+}
+
+label {
+    color: #075985;
+}
+
+.botao {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    background: linear-gradient( #0EA5E9, #075985);
+    padding: 10px;
+    border-radius: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+#intro {
+    padding: 100px 20px;
+    background: linear-gradient(#E0F2FE, #BAE6FD);
+    text-align: center;
+
+}
+
+#intro h2 {
+    font-size: 40px;
+    color: #075985;
+    margin-bottom: 20px;
+}
+
+#intro p {
+    font-size: 19px;
+    color: #164E63;
+    line-height: 1.6;
+}
+
+span {
+    color: #0284C7;
+}
+
+#idContainer {
+    padding: 30px;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+}
+
+.tcg-card {
+    background-color: #F0F9FF;
+    width: 30%;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(7, 89, 133, 0.2);
+    border: 2px solid #7DD3FC;
+    transition: transform 0.3s;
+}
+
+.tcg-card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    color: #075985;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.card-types {
+    color: #0284C7;
+    font-weight: bold;
+}
+
+footer {
+    padding: 30px;
+    background-color: #075985;
+    color: white;
+    text-align: center;
+}
