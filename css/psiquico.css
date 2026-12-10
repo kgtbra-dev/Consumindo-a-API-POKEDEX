@@ -64,9 +64,18 @@ label {
    flex-wrap: wrap;
    justify-content: center;
    gap: 20px;
+   align-items: center;
 }
 
 .tcg-card {
     background-color: aqua;
     width: 30%;
+}
+
+.card-header {
+    color: rgb(255, 1, 1);
+}
+
+.card-types {
+    color: rgb(0, 4, 255);
 }
