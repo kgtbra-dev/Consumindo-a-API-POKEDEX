@@ -68,16 +68,16 @@ h1 {
 #introducao h2 {
     margin-top: 60px;
     font-size: 70px;
+    background-image: linear-gradient(to left, rgb(255, 46, 46), white);
+    background-clip: text ;
+    color: transparent;
+    display: inline-block;
 }
 
 #introducao p {
     margin-top: 10px;
     font-size: 25px;
-    max-width: 1200px;
-}
-
-span {
-    color: red;
+    max-width: 1050px;
 }
 
 #titulo-intro article {
