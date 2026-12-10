@@ -67,6 +67,7 @@ label {
 }
 
 #idContainer {
+    margin-top: 20px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
@@ -85,4 +86,14 @@ label {
 
 .card-types {
     color: rgb(0, 4, 255);
+}
+
+#intro {
+    padding: 15px 20px;
+    background-color: blue;
+    font-size: xx-large;
+}
+
+span {
+    color: blueviolet;
 }
