@@ -54,16 +54,6 @@ h1 {
     gap: 20px;
 }
 
-#balao {
-    background-color: rgba(255, 255, 255, 0.945);
-    color: red;
-    border-radius: 30px;
-    padding: 2px 4px;
-    margin-bottom: 10px;
-    border: 1.5px solid rgb(255, 0, 0);
-    
-}
-
 #introducao {
     display: flex;
     flex-direction: column;
@@ -76,6 +66,7 @@ h1 {
 }
 
 #introducao h2 {
+    margin-top: 60px;
     font-size: 70px;
 }
 
