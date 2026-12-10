@@ -120,7 +120,7 @@ h1 {
 }
 
 span {
-    background-image: linear-gradient(to left, rgb(119, 46, 255), rgb(255, 40, 40));
+    background-image: linear-gradient(to left, rgb(119, 46, 255), rgb(255, 0, 0));
     background-clip: text ;
     color: transparent;
     display: inline-block;
