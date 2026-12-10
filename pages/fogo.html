@@ -1,9 +1,54 @@
-<!--Cada página é dedicada a
-uma categoria elemental e renderiza, no mínimo, 6 cards de Pokémon daquele tipo obtidos dinamicamente da API.-->
+<!DOCTYPE html>
+<html lang="pt-BR">
 
-<!--O layout dos cards não deve se limitar a um quadro simples de dados; ele deve simular as cartas colecionáveis de livraria:
-• Moldura Temática & Cabeçalho: Borda com cantos arredondados destacada na cor do elemento, exibindo nome em maiúsculo e
-número (#ID).
-• Ilustração Oficial em Destaque: Imagem de alta fidelidade obtida da chave sprites.other['official-artwork'].front_default.
-• Faixa de Tipos & Medidas Convertidas: Badges estilizadas com os tipos e indicação de altura (m) e peso (kg) convertidos.
-• Barra de Status / Atributos: Exibição visual de pontos de vida (HP) ou atributos principais para reforçar a estética de jogo de cartas.-->
+<head>
+    <meta charset="UTF-8" />
+    <title>Fogo</title>
+    <link rel="stylesheet" href="../css/fogo.css" />
+    <script src="../js/api.js" defer></script>
+</head>
+
+<body>
+    <header id="header-inicio">
+        <section>
+            <section id="section-img">
+                <article>
+                    <img id="logo" src="../assets/img/pokebola.png" alt="imagem de uma pokebola, metade vermelha metade preta">
+                </article>
+                <article>
+                    <h1>Pokédex</h1>
+                </article>
+            </section>
+            <section id="menu-header">
+                <p><b><a class="botao-menu" href="#">Início</a></b></p>
+                <p><b><a class="botao-menu" href="pages/equipe.html">Equipe</a></b></p>
+            </section>
+        </section>
+    </header>
+
+    <main>
+        <section id="intro">
+            <h2>Conheça os Pokémons do tipo <span>fogo</span></h2>
+            <p>Descubra mais sobre os Pokémons do tipo fogo e suas habilidades especiais.</p>
+
+        </section>
+
+        <section id="idContainer">
+
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <p>Projeto criado para a disciplina de Projetos e Back-End</p>
+        </section>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            carregarCardsPorTipo('fire', 'idContainer')
+        })
+
+    </script>
+</body>
+
+</html>
