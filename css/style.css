@@ -61,6 +61,7 @@ h1 {
     padding: 2px 4px;
     margin-bottom: 10px;
     border: 1.5px solid rgb(255, 0, 0);
+    
 }
 
 #introducao {
@@ -135,7 +136,7 @@ span {
     margin: 60px 20px;
 }
 
-.elemento {
+#elemento-fogo {
     border-top: 5px solid rgb(255, 144, 54);
     width: 80vh;
     background-color: antiquewhite;
@@ -144,13 +145,13 @@ span {
     transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
 }
 
-.elemento:hover {
+#elemento-fogo:hover {
     transform: translateY(-8px);
     box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
     border-top: 5px solid rgb(207, 85, 14);
 }
 
-.elemento img {
+#elemento-fogo img {
     background-color: rgb(255, 211, 169);
     width: 12vh;
     height: 12vh;
@@ -166,7 +167,7 @@ span {
     margin-bottom: 10px;
 }
 
-.elemento a {
+#elemento-fogo a {
     background-color: rgb(255, 144, 54);
     text-decoration: none;
     color: white;
@@ -175,8 +176,113 @@ span {
     transition: all 0.4s ease-in-out;
 }
 
-.elemento a:hover {
+#elemento-fogo a:hover {
     background-color: rgb(207, 85, 14);
+}
+
+#elemento_roxoo {
+    border-top: 5px solid #ba79ff ;
+    width: 80vh;
+    background-color: rgb(224, 195, 255);
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
+}
+
+#elemento_roxoo:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #a047ff;
+}
+
+#elemento_roxoo img {
+    background-color: rgb(210, 168, 255);
+    width: 12vh;
+    height: 12vh;
+    border-radius: 20px;
+}
+
+#elemento_roxoo a {
+    background-color:  #ba79ff;
+    text-decoration: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+#elemento_roxoo a:hover {
+    background-color: #a047ff;
+}
+
+#elemento-agua {
+    border-top: 5px solid #2caafd;
+    width: 80vh;
+    background-color: #88c0ff ;
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
+}
+
+#elemento-agua:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid rgb(0, 124, 206);
+}
+
+#elemento-agua img {
+    background-color: #2caafd;
+    width: 12vh;
+    height: 12vh;
+    border-radius: 20px;
+}
+
+#elemento-agua a {
+    background-color:  #2caafd;
+    text-decoration: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+#elemento-agua a:hover {
+    background-color: rgb(0, 124, 206);
+}
+
+#elemento-sombrio {
+    border-top: 5px solid #4a4a41;
+    width: 80vh;
+    background-color: #bfc1c4 ;
+    border-radius: 10px;
+    padding: 20px;
+    transition: all 0.4s ease-in-out, box-shadow 0.3 ease;
+}
+
+#elemento-sombrio:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 30px rgba(0, 0, 0, 0.1);
+    border-top: 5px solid #000000;
+}
+
+#elemento-sombrio img {
+    background-color: rgb(106, 106, 106);
+    width: 12vh;
+    height: 12vh;
+    border-radius: 20px;
+}
+
+#elemento-sombrio a {
+    background-color:  #4a4a41;
+    text-decoration: none;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.4s ease-in-out;
+}
+
+#elemento-sombrio a:hover {
+    background-color: #000000;
 }
 
 footer {
@@ -184,4 +290,20 @@ footer {
     color: white;
     padding: 15px 20px;
     text-align: center;
+}
+
+#fogo {
+    color: rgb(207, 85, 14);
+}
+
+#psiquico {
+    color: #5200aa;
+}
+
+#agua {
+    color: rgb(0, 52, 156);
+}
+
+#sombrio {
+    color: #000000;
 }
