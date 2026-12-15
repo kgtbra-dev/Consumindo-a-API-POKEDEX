@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#header-inicio {
+    padding: 15px 20px;
+    background-color: rgb(255, 51, 51);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+}
+
+#header-inicio section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#logo {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+h1 {
+    font-size: 40px;
+    color: white;
+}
+
+.botao-menu {
+    text-decoration: none;
+    color: red;
+    font-size: 20px;
+    background-color: rgb(255, 255, 255);
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.4s ease-in-out;
+}
+
+.botao-menu:hover {
+    color: white;
+    background-color: rgb(160, 11, 11);
+}
+
+#menu-header {
+    display: flex;
+    gap: 20px;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fffacd;
+    color: #333;
+}
+
+.hero {
+    background-color: #ffde59;
+    color: black;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: black;
+}
+
+.hero-texto {
+    font-size: 17px;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.6;
+}
+
+.proposito {
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.proposito h2 {
+    font-size: 30px;
+    color: rgb(160, 11, 11);
+    margin-bottom: 35px;
+}
+
+.proposito-lista {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.proposito-lista li {
+    background-color: #ffffff;
+    padding: 30px 25px;
+    border-radius: 10px;
+    border: 2px solid rgb(160, 11, 11);
+    width: 33%;
+    transition: 0.3s;
+    animation: aparecer 0.8s;
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.proposito-lista h3 {
+    color: rgb(160, 11, 11);
+    font-size: 22px;
+    margin-bottom: 15px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.proposito-lista p {
+    color: #555555;
+    font-size: 16px;
+    line-height: 1.5;
+    transition: 0.3s;
+}
+
+.proposito-lista li:hover {
+    background-color: rgb(160, 11, 11);
+}
+
+.proposito-lista li:hover h3,
+.proposito-lista li:hover p {
+    color: #ffffff;
+}
+
+.equipe {
+    background-color: #fff383;
+    padding: 60px 40px;
+}
+
+.equipe-intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.equipe-intro h2 {
+    color: rgb(160, 11, 11);
+    font-size: 20px;
+    margin-bottom: 8px;
+    text-align: center;
+    width: 100%;
+}
+
+.equipe-intro p {
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+}
+
+.equipe-grade {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.equipe-grade li {
+    background-color: white;
+    text-align: center;
+    border-radius: 10px;
+    padding-bottom: 25px;
+}
+
+.foto {
+    width: 100%;
+    height: 500px;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px 10px 0 0;
+}
+
+.equipe-grade h3 {
+    color: rgb(160, 11, 11);
+    margin: 20px 0 8px;
+    text-align: center;
+}
+
+.cargo {
+    color: rgb(160, 11, 11);
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.equipe-grade li p:last-child {
+    color: #666;
+    padding: 0 15px;
+    line-height: 1.5;
+}
+
+footer {
+    background-color: rgb(255, 51, 51);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .proposito-lista {
+        flex-direction: column;
+    }
+
+    .proposito-lista li {
+        width: 100%;
+    }
+
+    .equipe-grade {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .proposito,
+    .equipe {
+        padding: 40px 20px;
+    }
+}
