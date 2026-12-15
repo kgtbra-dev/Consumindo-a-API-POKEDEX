@@ -69,7 +69,16 @@ https://pokeapi.co/api/v2/type/{tipo}
 ```text
 https://pokeapi.co/api/v2/pokemon/{id-ou-nome}
 ```
-
+---
+| Integrante | Função |
+|---|---|
+| Kevin Goulart Trevisan | Scrum Master |
+| Maria Eduarda Rosa | Product Owner |
+| Maria Eduarda Faria da Silva | Desenvolvedora Front-End |
+| Thiago | Desenvolvedor Front-End e Back-End |
+| Isabella Mayumi | Desenvolvedora Front-End |
+| Victória Brito | Desenvolvedora Front-End |
+---
 ## 🚀 Como executar o projeto
 
 1. Faça o download ou clone este repositório.
