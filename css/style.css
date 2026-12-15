@@ -87,23 +87,26 @@ h1 {
 }
 
 #botaos-intro {
-    display: flex;
-    justify-content: space-between;
     margin-top: 20px;
     gap: 5vh;
 }
 
 .botao-intro {
     text-decoration: none;
+    background-image: linear-gradient(to left, rgb(119, 46, 255), rgb(255, 0, 0));
     color: white;
-    background-color: red;
+    display: inline-block;
+    background-color: rgb(134, 2, 2);
     padding: 5px 10px;
-    border-radius: 5px;
+    border-radius: 50px;
     transition: all 0.4s ease-in-out;
 }
 
 .botao-intro:hover {
-    background-color: rgb(160, 11, 11);
+    background-image: linear-gradient(to left, rgb(84, 33, 177), rgb(173, 3, 3));
+    color: white;
+    display: inline-block;
+    background-color: rgb(134, 2, 2);
 }
 
 #pre-cards {
