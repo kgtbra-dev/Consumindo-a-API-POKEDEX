@@ -11,7 +11,7 @@ body {
 
 #header-inicio {
     padding: 15px 20px;
-    background:rgb(253, 121, 33);
+    background: rgb(253, 121, 33);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     width: 100%;
 }
@@ -60,7 +60,7 @@ label {
 .botao {
     text-decoration: none;
     color: rgb(255, 255, 255);
-    background: linear-gradient(to left,  rgb(255, 140, 0), rgb(180, 30, 0));
+    background: linear-gradient(to left, rgb(255, 140, 0), rgb(180, 30, 0));
     padding: 5px 10px;
     border-radius: 5px;
     transition: all 0.3s ease-in-out;
@@ -75,15 +75,21 @@ label {
     gap: 20px;
 }
 
+
 .tcg-card {
-    background-color:rgb(255, 190, 80);
+    border: 3px solid #ca5510;
+    background-color: rgb(255, 190, 80);
+    text-align: center;
     width: 25%;
-    border-radius: 15px;
+    border-radius: 30px;
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0 4px 10px rgba(7, 89, 133, 0.2);
+    text-align: center;
+    color: rgb(190, 20, 10);
 }
 
-.card-header {
-    color: rgb(190, 20, 10);
-    text-align: center;
+.tcg-card:hover {
+    transform: translateY(-8px);
 }
 
 .card-types {
@@ -102,7 +108,7 @@ span {
 }
 
 .badge {
-    color:black;
+    color: black;
 }
 
 footer {
