@@ -58,8 +58,6 @@ O projeto busca proporcionar uma experiência intuitiva e responsiva, adaptando-
 
 O projeto utiliza a **PokéAPI**, uma API REST gratuita que disponibiliza informações sobre Pokémon.
 
-**Documentação oficial:** https://pokeapi.co/docs/v2
-
 **Endpoint de tipos:**
 
 ```text
