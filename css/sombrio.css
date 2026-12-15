@@ -6,12 +6,12 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #0D0E12;
+    background-color: #080D1A;
 }
 
 #header-inicio {
     padding: 15px 20px;
-    background-color: rgb(255, 51, 51);
+    background: linear-gradient(#080D1A, #0F1B33);
     box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     width: 100%;
 }
@@ -20,6 +20,11 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+}
+
+#section-img {
+    display: flex;
+    align-items: center;
 }
 
 #logo {
@@ -33,19 +38,45 @@ h1 {
     color: white;
 }
 
+#intro {
+    padding: 100px 20px;
+    background: radial-gradient(circle at top center, #0D3B4C 0%, #081C28 50%, #06131C 100%);
+    text-align: center;
+
+}
+
+#intro h2 {
+    margin-top: 60px;
+    font-size: 70px;
+    color: #F8FAFC;
+    display: inline-block;
+}
+
+
+#intro p {
+    font-size: x-large;
+    color:#94A3B8;
+    
+}
+
+span {
+    color: #0d4a64;
+}
+
+
+
 .botao-menu {
     text-decoration: none;
-    color: red;
+    color: rgb(40, 91, 185);
     font-size: 20px;
     background-color: rgb(255, 255, 255);
     padding: 5px 10px;
     border-radius: 5px;
-    transition: all 0.4s ease-in-out;
 }
 
 .botao-menu:hover {
     color: white;
-    background-color: rgb(160, 11, 11);
+    background-color: rgb(10, 71, 73);
 }
 
 #menu-header {
@@ -53,44 +84,49 @@ h1 {
     gap: 20px;
 }
 
-label {
-    color: aliceblue;
-}
-
-.botao {
-    text-decoration: none;
-    color: rgb(255, 255, 255);
-    background: rgb(54, 52, 52);
-    padding: 5px 10px;
-    border-radius: 5px;
-    transition: all 0.3s ease-in-out;
-}
-
 #idContainer {
-    margin-top: 20px;
+    padding: 50px 0px;
+    margin: 40px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
     align-items: center;
-    gap: 20px;
+    gap: 40px;
 }
 
 .tcg-card {
-    background-color: rgb(7, 233, 233);
-    width: 30%;
+    border:2px solid #1E293B;
+    background-color: #111A2E;
+    color:#F8FAFC;
+    text-align: center;
+    width: 25%;
+    border-radius: 30px;
+    transition: all 0.4s ease-in-out;
+    box-shadow: 0 8px 24px rgba(2, 6, 17, 0.7);
+}
+
+.tcg-card:hover {
+    transform: translateY(-8px);
 }
 
 .card-header {
-    color: rgb(255, 1, 1);
+    color: #F8FAFC;
 }
 
-.card-types {
-    color: rgb(0, 4, 255);
+.card-info {
+    color: #94A3B8;
 }
 
-#intro {
-    padding: 100px 20px;
-    background: radial-gradient(circle at top center, #450A0A 0%, #141417 50%, #09090B 100%);
-    border-bottom: 1px solid rgba(220, 38, 38, 0.25);
-    text-align: start;
+.badge {
+    color: #38BDF8;
+
+}
+
+
+footer {
+    background-color: #050811;
+    color: #94A3B8;
+    padding: 30px 20px;
+    text-align: center;
+    border-top: 1px solid #1E293B;
 }

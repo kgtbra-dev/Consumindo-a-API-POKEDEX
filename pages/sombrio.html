@@ -14,14 +14,14 @@
             <section id="section-img">
                 <article>
                     <img id="logo" src="../assets/img/pokebola.png"
-                        alt="imagem de uma pokebola, metade vermelha metade preta">
+                        alt="imagem de uma pokebola, metade vermelha metade branca">
                 </article>
                 <article>
                     <h1>Pokédex</h1>
                 </article>
             </section>
             <section id="menu-header">
-                <p><b><a class="botao-menu" href="#">Início</a></b></p>
+                <p><b><a class="botao-menu" href="../index.html">Início</a></b></p>
                 <p><b><a class="botao-menu" href="pages/equipe.html">Equipe</a></b></p>
             </section>
         </section>
@@ -29,36 +29,9 @@
 
     <main>
         <section id="intro">
-            <p class="texto_pequeno"> Mundo Pokémon</p>
             <h2>Conheça os Pokémons do tipo <span>sombrio</span></h2>
-            <p class="subtitulo">
-                Conhecidos por sua astúcia, velocidade e estilo de luta imprevisível,
-                os Pokémon do tipo Sombrio dominam as sombras e são imunes a poderes psíquicos. 
-                Explore abaixo todos os dados e estatísticas dessas criaturas extraídos diretamente da PokéAPI.
-            </p>
-            <div class="acoes-intro">
-                <a href="#poke-sombrio" class="btn-destaque"> Galeria dos Pokémons sombrios</a>
-            </div>
-        </section>
-        
-        <section id="poke-sombrio" class="secao-pokemon">
-            <div class="cabecalho-secao">
-                <h2> Galeria pokémons sombrios </h2>
-                <p class="descricao-secao">
-                    Descubra os Pokémon do tipo Sombrio menos conhecidos que dominam as trevas.
-                    Navegue pela lista abaixo e revele os atributos e segredos de cada espécie.
-                </p>
-            </div>
-
-            <div id="lista-cards" class="grid-cards">
-                <article class="card-poke">
-                    <div class="card-topo">
-                    <h3></h3>
-                    <p class="descricao">
-                        Carreiras e cursos técnicos que envolvem a aplicação de conceitos físicos, como energia, movimento e sistemas, em contextos industriais e tecnológicos.
-                    </p>
-                    </div>
-
+            <p>Muito além dos favoritos de sempre, existem criaturas ocultas que dominam as trevas com astúcia e poder.
+                Descubra os Pokémon do tipo Sombrio menos conhecidos e explore todos os seus dados abaixo.</p>
         </section>
 
         <section id="idContainer">
@@ -67,11 +40,13 @@
     </main>
 
     <footer>
-
+        <section>
+            <p>Projeto criado para a disciplina de Projetos e Back-End</p>
+        </section>
     </footer>
     <script>
         document.addEventListener("DOMContentLoaded", function () {
-            carregarCardsPorTipo('sombrio', 'idContainer')
+            carregarCardsPorTipo('dark', 'idContainer')
         })
 
     </script>
